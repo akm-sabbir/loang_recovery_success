@@ -1,0 +1,123 @@
+2026-06-25 19:23:13,400 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\main.py run 39] dev: INFO: Initializing pipeline run execution...
+2026-06-25 19:23:13,400 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\main.py load_configuration 28] dev: INFO: Loading configuration file from: config.yaml
+2026-06-25 19:23:13,403 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\main.py run 61] dev: INFO: Processing sequence started for component: CohortDataLoader(logger=<Logger dev (INFO)>)
+2026-06-25 19:23:13,508 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py load_data 51] dev: INFO: Loaded Data Successfully
+2026-06-25 19:23:13,515 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py load_data 52] dev: INFO: ---------------  Table Head  --------------- 
+    Asset ID Origination Date  Total Advance  Total EMI Payment Date Payment Amount
+0       264       2024-01-31        17160.0    20540.0   2024-02-07            860
+1       264       2024-01-31        17160.0    20540.0   2024-02-14            860
+2       264       2024-01-31        17160.0    20540.0   2024-02-21            860
+3       264       2024-01-31        17160.0    20540.0   2024-02-28            860
+4       264       2024-01-31        17160.0    20540.0   2024-03-06            860
+2026-06-25 19:23:13,515 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py load_data 53] dev: INFO: ---------------End of Table---------------
+2026-06-25 19:23:13,515 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py drop_duplicate_rows 104] dev: INFO: Size of the loaded dataset before cleaning: 11894
+2026-06-25 19:23:13,518 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py drop_duplicate_rows 106] dev: INFO: Size of the dataset after dropping duplicates: 11256
+2026-06-25 19:23:13,525 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 65] dev: INFO: 
+        Asset ID Origination Date  Total Advance  Total EMI Payment Date Payment Amount
+11888     13747       2025-10-24         8249.0    11600.0   2027-11-27           2000
+11889     13747       2025-10-24         8249.0    11600.0   2025-12-23           1500
+11890     13747       2025-10-24         8249.0    11600.0   2026-01-21           1940
+11891     13747       2025-10-24         8249.0    11600.0   2026-02-22           1950
+11892     24105       2026-01-06        16499.0    24359.0   1970-01-01           2500
+11893     24105       2026-01-06        16499.0    24359.0   2026-03-14           2913
+2026-06-25 19:23:13,530 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 68] dev: INFO: Size of the dataframe with Zero Payment Amount 490
+2026-06-25 19:23:13,530 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 69] dev: INFO: Size of the dataframe with InValid Payment Amount 4397
+2026-06-25 19:23:13,531 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 71] dev: INFO: Size of the dataframe with Valid Payment Amount 6859
+2026-06-25 19:23:13,532 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 73] dev: INFO: Asset ID data types int64
+2026-06-25 19:23:13,536 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 74] dev: INFO: 
+       Asset ID  Payment Amount
+11888     13747          2000.0
+11892     24105          2500.0
+2026-06-25 19:23:13,536 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 76] dev: INFO: Size of unique Asset ID's with valid Payment Amount 349
+2026-06-25 19:23:15,740 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_payment_values 82] dev: INFO: Size of Asset IDs still containing invalid Payment Amount 71
+2026-06-25 19:23:15,747 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py handle_missing_payment 115] dev: INFO: 
+       Asset ID Origination Date  Total Advance  Total EMI Payment Date  Payment Amount
+10056      1453       2024-11-18        17991.0    31608.0   2024-12-15             NaN
+10057      1453       2024-11-18        17991.0    31608.0   2025-01-15             NaN
+10058      1453       2024-11-18        17991.0    31608.0   2025-02-16             NaN
+10059      1453       2024-11-18        17991.0    31608.0   2025-03-15             NaN
+10060      1453       2024-11-18        17991.0    31608.0   2025-04-15             NaN
+10061      1453       2024-11-18        17991.0    31608.0   2025-05-15             NaN
+10062      1453       2024-11-18        17991.0    31608.0   2025-06-15             NaN
+10063      1453       2024-11-18        17991.0    31608.0   2025-07-15             NaN
+10064      1453       2024-11-18        17991.0    31608.0   2025-10-05             NaN
+10066      1453       2024-11-18        17991.0    31608.0   2025-10-16             NaN
+2026-06-25 19:23:15,747 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py handle_missing_payment 116] dev: INFO: number of rows containing abnormal payment amount: 71
+2026-06-25 19:23:15,748 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py handle_missing_payment 118] dev: INFO: 71 abnormal payment amount replaced with zeros
+2026-06-25 19:23:15,748 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py handle_missing_payment 119] dev: INFO: Replace negative payment amount with zeros if any
+2026-06-25 19:23:15,754 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_date_format 129] dev: INFO: number of rows containing abnormal origination date: 0
+2026-06-25 19:23:15,763 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_date_format 132] dev: INFO: number of rows containing abnormal payment date: 0
+2026-06-25 19:23:15,763 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_date_format 133] dev: INFO: size of table before dropping any abnormal dates: 11256
+2026-06-25 19:23:15,764 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py fix_date_format 135] dev: INFO: size of table after dropping abnormal Origination and Payment date: 11256
+2026-06-25 19:23:15,764 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py remove_invalid_timeline 142] dev: INFO: size of table before dropping any invalid timeline: 11256
+2026-06-25 19:23:15,765 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_data_loader.py remove_invalid_timeline 146] dev: INFO: size of table after dropping all the invalid timeline: 11251
+2026-06-25 19:23:15,822 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\main.py run 61] dev: INFO: Processing sequence started for component: CohortSummary(table=(11251, 6), logger=<Logger dev (INFO)>)
+2026-06-25 19:23:15,832 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py form_moic 49] dev: INFO: Size of the unique Total Advance: 351
+2026-06-25 19:23:23,694 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py form_moic 54] dev: INFO: 
+          Cohort_Total_Advance  Total EMI
+Cohort                                  
+2024-01              102945.0   122950.0
+2024-02              136095.0   180965.0
+2024-03              795665.0  1097949.0
+2024-04              368935.0   506227.0
+2024-05              224805.0   315573.0
+2024-06              447855.0   643750.0
+2024-07              286900.0   401525.0
+2024-08              325990.0   467535.0
+2024-09              408306.0   611424.0
+2024-10              461204.0   743487.0
+2024-11              634639.0  1039457.0
+2024-12              267439.0   468614.0
+2025-09                9749.0    14420.0
+2025-10                8249.0    11600.0
+2026-01               16499.0    24359.0
+2026-06-25 19:23:23,704 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py run 200] dev: INFO: Start generating the Cohort Summary Table
+2026-06-25 19:23:23,723 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py run 202] dev: INFO: End of generation the Cohort Summary Table
+2026-06-25 19:23:23,723 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py run 203] dev: INFO: Start generating NET MOIC plot
+2026-06-25 19:23:23,735 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py plot_mob_cum_moic_shifted_mob 141] dev: INFO: 
+     Cohort_Start_Index  Shifted_MOB
+0                     1            0
+7                     2            0
+15                    3            1
+40                    4            2
+52                    5            3
+75                    6            4
+97                    7            5
+118                   8            6
+138                   9            7
+157                  10            8
+175                  11            9
+192                  12           10
+208                  21           19
+215                  22           22
+218                  25           25
+2026-06-25 19:23:23,760 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py plot_mob_cum_moic_shifted_mob 161] dev: INFO: 
+      Cohort  MOB  Payment Amount  Cohort_Total_Advance  Total EMI  Payment_MOIC  Cumulative_MOIC  Cohort_Start_Index  Shifted_MOB  Visual_MOIC
+218  2026-01    2          2913.0               16499.0    24359.0      0.176556         0.176556                  25           25     0.000000
+219  2026-01    2          2913.0               16499.0    24359.0      0.176556         0.176556                  25           26     0.176556
+2026-06-25 19:23:23,760 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py plot_mob_cum_moic_shifted_mob 162] dev: INFO: Following is the Head of Table used for Plot generation
+2026-06-25 19:23:23,786 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py plot_mob_cum_moic_shifted_mob 163] dev: INFO: ---------------  Table Head  ---------------
+       Cohort  MOB  Payment Amount  Cohort_Total_Advance  Total EMI  Payment_MOIC  Cumulative_MOIC  Cohort_Start_Index  Shifted_MOB  Visual_MOIC
+0   2024-01    1         23498.0              102945.0   122950.0      0.228258         0.228258                   1            0     0.000000
+1   2024-01    2         24097.0              102945.0   122950.0      0.234076         0.462334                   1            1     0.000000
+2   2024-01    3         39580.0              102945.0   122950.0      0.384477         0.846811                   1            2     0.846811
+3   2024-01    4         12689.0              102945.0   122950.0      0.123260         0.970071                   1            3     0.970071
+4   2024-01    5         11843.0              102945.0   122950.0      0.115042         1.085113                   1            4     1.085113
+5   2024-01    6          4950.0              102945.0   122950.0      0.048084         1.133197                   1            5     1.133197
+6   2024-01    9          2493.0              102945.0   122950.0      0.024217         1.157414                   1            8     1.157414
+7   2024-02    0          7520.0              136095.0   180965.0      0.055256         0.055256                   2            0     0.000000
+8   2024-02    1         39238.0              136095.0   180965.0      0.288313         0.343569                   2            1     0.000000
+9   2024-02    2         45839.0              136095.0   180965.0      0.336816         0.680385                   2            2     0.000000
+10  2024-02    3         37288.0              136095.0   180965.0      0.273985         0.954370                   2            3     0.954370
+11  2024-02    4         41563.0              136095.0   180965.0      0.305397         1.259767                   2            4     1.259767
+12  2024-02    5         33923.0              136095.0   180965.0      0.249260         1.509027                   2            5     1.509027
+13  2024-02    6         13982.0              136095.0   180965.0      0.102737         1.611764                   2            6     1.611764
+14  2024-02    8          3533.0              136095.0   180965.0      0.025960         1.637724                   2            8     1.637724
+15  2024-03    0         95214.0              795665.0  1097949.0      0.119666         0.119666                   3            1     0.000000
+16  2024-03    1        217041.0              795665.0  1097949.0      0.272779         0.392445                   3            2     0.000000
+17  2024-03    2        198963.0              795665.0  1097949.0      0.250059         0.642504                   3            3     0.000000
+18  2024-03    3        192283.0              795665.0  1097949.0      0.241663         0.884167                   3            4     0.884167
+19  2024-03    4        172756.0              795665.0  1097949.0      0.217122         1.101289                   3            5     1.101289
+2026-06-25 19:23:23,786 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py plot_mob_cum_moic_shifted_mob 164] dev: INFO: ---------------End of Table---------------
+2026-06-25 19:23:42,572 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\cohort_moic_summary.py run 205] dev: INFO: End of generating NET MOIC plot
+2026-06-25 19:23:42,573 [D:\DataTransfer_Sabbir\data_analysis_text\sahaj_assignment\src\main.py run 67] dev: INFO: Pipeline run execution completed safely.

@@ -1,0 +1,32 @@
+version: 1
+disable_existing_loggers: False
+
+formatters:
+  primary:
+    format: "%(asctime)s [%(funcName)s %(lineno)d] %(name)s: %(message)s"
+  extended:
+    format: "%(asctime)s [%(pathname)s %(funcName)s %(lineno)d] %(name)s: %(levelname)s: %(message)s"
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: primary
+
+  file_handler:
+    #class: logging.handlers.RotatingFileHandler
+    #maxBytes: 40960
+    #backupCount: 2
+    class: logging.FileHandler
+    level: INFO
+    filename: logtest.log
+    formatter: extended
+    mode: 'w'
+
+loggers:
+  dev:
+    handlers: [file_handler]
+  test:
+    handlers: [console]
+root:
+  handlers: [file_handler]

@@ -1,0 +1,38 @@
+Datapath_input: Data\sahaj_data
+
+Datapath_output: Data\sahaj_data
+
+Files:
+  - name: Installment_shorter_sampled
+    ext: .csv
+    sheet: Installment_shorter_sampled
+    params:
+      - Asset ID
+      - Origination Date
+      - Total Advance
+      - Total EMI
+      - Payment Date
+      - Payment Amount
+    score_range:
+      - 100
+      - 100
+      - 100
+    output: cleaned_data
+    output_ext: .csv
+  - name: cohort_summary_table
+    ext: .csv
+    sheet: EMI_DATASET
+    params:
+      - 'Lab 1 (Real)'
+      - 'Lab 2 (Real)'
+      - 'Lab 3 (Real)'
+    score_range:
+      - 25
+      - 30
+      - 30
+    output: NET_MOIC
+    output_ext: .png
+
+Storage:
+  s3_bucket: my-data-bucket
+  region: us-east-1
